@@ -92,7 +92,7 @@ for r in secs:
     if sc>=.74 and best.get('d'): r['d']=re.sub(r'<[^>]+>','',best['d']).strip();r['u']=best['u'];hits+=1
 R=[];P=[]
 for f in(roads2,roads1):
-    d=json.load(open(f))['data']['alexandria'][0]['data']['stdout']
+    d=open(f).read()
     for ln in d.strip().split('\n'):
         x=json.loads(ln);a=x['a']
         if 'OBJECTID' in a: R.append((a,x['g']))
