@@ -8,7 +8,7 @@ Open `index.html` in a browser. It is self-contained and needs no server.
 
 `python3 build.py` joins `src/` into `index.html`.
 
-`tools/rebuild.sh` regenerates `src/data.json` from the saved copies in `sources/` (`tap1a.md agencies.json roads1.json roads2.json`), and prints any total that does not match the state's.
+`tools/rebuild.sh` regenerates `src/data.json` from the saved copies in `sources/` (`tap1a.md agencies.json roads1.jsonl roads2.jsonl`), and prints any total that does not match the state's.
 
 ## Sources
 
