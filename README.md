@@ -10,6 +10,8 @@ Open `index.html` in a browser. It is self-contained and needs no server.
 
 `tools/rebuild.sh` regenerates `src/data.json` from the saved copies in `sources/` (`tap1a.md agencies.json roads1.jsonl roads2.jsonl`), and prints any total that does not match the state's.
 
+`node tools/make_images.js` redraws `favicon.ico`, `apple-touch-icon.png` and the link preview card `preview.png` from `src/icon.svg` and the page's own map. If the site moves, change the address in the `og:` tags in `src/index.html`.
+
 ## Sources
 
 - 2026-27 budget, Part IA, ratified (H. 5126): scstatehouse.gov
