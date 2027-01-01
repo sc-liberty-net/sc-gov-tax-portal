@@ -1,0 +1,484 @@
+# People named on the Your Employees page. One per line: name | title | budget section | yearly pay | source
+# A line starting with @ opens a group. Edit this file, then run: python3 tools/build_people.py
+# The source is db (state salary database, updated November 30, 2026) or budget (pay from the 2026-27 budget line, because the office is not in the database).
+# section may carry a budget line id after a slash, such as 65/65.0.0, when that person has their own line in the budget.
+# "-" as a name means the office is shown without a name.
+@elected
+Henry McMaster|Governor|92A/92A.0.0|106078|db
+Pamela Evette|Lieutenant Governor|92A/92A.0.1|46545|budget
+Alan Wilson|Attorney General|59/59.0.0|208000|db
+Mark Hammond|Secretary Of State|96/96.0.0|135000|db
+Curtis Loftis|State Treasurer|98/98.0.0|164000|db
+Brian Gaines|Comptroller General|97/97.0.0|151000|db
+Ellen Weaver|Superintendent Of Education|1/1.0.0|214000|db
+Hugh Weathers|Commissioner Of Agriculture|44/44.0.0.0|162000|db
+@heads
+Blon Hardee|Agency Head|25/*|320871|db
+Marcia Adams|Agency Head|93/*|316599|db
+Stephen Gillespie|Agency Head|104/*|305760|db
+Harry Lightsey|Agency Head|50/*|301392|db
+Frank Rainwater|Agency Head|103/*|279515|db
+Mark Keel|Agency Head|62/*|267036|db
+Joel Anderson|Agency Head|65/*|264300|db
+Eunice Medina|Agency Head|33/*|264300|db
+Justin Powell|Agency Head|84/*|254099|db
+Anthony Catone|Agency Head|38/*|250000|db
+Peggy Boykin|Agency Head|108/*|242541|db
+Lawrence Perez|Agency Head|11/*|240071|db
+Thomas Mullikin|Agency Head|47/*|238624|db
+Robin Stilwell|Agency Head|100/*|237500|db
+Robert Woods|Agency Head|63/*|237487|db
+Adrienne Fairwell|Agency Head|8/*|230000|db
+Myra Reece|Agency Head|55/*|228622|db
+Felicia Johnson|Agency Head|32/*|217000|db
+Laurel Hendrick|Agency Head|67/*|215702|db
+Cedric Adderley|Agency Head|9|215000|db
+Constance Holloway|Agency Head|34/*|214200|db
+Daniel Dorsel|Agency Head|10/*|211150|db
+Duane Parrish|Agency Head|49/*|206552|db
+William Floyd|Agency Head|83/*|206000|db
+W. Hartley Powell|Agency Head|109/*|204163|db
+Benjamin Duncan|Agency Head|92D/*|195000|db
+Meghan Walker|Agency Head|110/*|194058|db
+Jocelyn Boyd|Agency Head|72/*|190000|db
+Emily Farr|Agency Head|81/*|190000|db
+Scott Phillips|Agency Head|43/*|188160|db
+Bonnie Ammons|Agency Head|54/*|187200|db
+James Ryan|Agency Head|61/*|186117|db
+Joseph Belangia|Agency Head|102/*|180000|db
+Robert Macdonald|Agency Head|42/*|180000|db
+Amy Bartow Melia|Agency Head|29/*|178519|db
+Kevin Shwedo|Agency Head|82/*|177998|db
+Timothy Keown|Agency Head|7/*|174800|db
+Brian Lamkin|Agency Head|94/*|172971|db
+Jake Gadsden|Agency Head|66/*|170000|db
+Michael Wise|Agency Head|78/*|169305|db
+Sue Moss|Agency Head|105/*|168700|db
+William Emerson|Agency Head|26/*|165000|db
+Gary Siegfried|Agency Head|87/*|165000|db
+Kristen McRee|Agency Head|74/*|163545|db
+Lewis Swindler|Agency Head|64/*|163000|db
+Alisa McDonald Warren|Agency Head|70/*|162414|db
+Connie Munn|Agency Head|40/*|162414|db
+Kathy Bickham|Agency Head|79/79.1.0|161000|db
+Jolene Madison|Agency Head|6/*|160000|db
+Tracy Vandervliet|Agency Head|2/*|159064|db
+Leesa Aiken|Agency Head|27/*|155000|db
+Erin Farthing|Agency Head|75/*|154873|db
+Todd McCaffrey|Agency Head|101/*|149690|db
+Carolyn Lybarker|Agency Head|80/*|143382|db
+Ronald Bodvake|Agency Head|79/79.2.0|140000|db
+Delores DaCosta|Agency Head|71/*|140000|db
+Allison Hunt|Agency Head|52/*|140000|db
+Robert Collar|Agency Head|5/*|134931|db
+Sara Goldsby|Agency Head|34/*|130376|db
+Margaret Bodman|Agency Head|41/*|127820|db
+Emily Osborne|Agency Head|48/*|125000|db
+Katherine Stevens|Agency Head|12/*|120000|db
+William Roberson|Agency Head|30/*|100560|db
+Lisa Catalanotto|Executive Director|60/60.0.0|165000|budget
+Dana Yow|Executive Director|4/4.0.0|146013|budget
+K. Earle Powell|Director|91E/91E.0.0|173000|budget
+-|Director|73/73.0.0|275600|budget
+-|Agency Head|31/31.0.0|258960|budget
+-|Director|99/99.0.0|230000|budget
+-|Code Commissioner & Director|91C/91C.0.1|216089|budget
+-|Director|53/53.0.0|146000|budget
+-|Agency Head|39/39.0.0|138000|budget
+-|Director|28/28.0.0|135000|budget
+-|Director|91D/91D.0.1|133278|budget
+-|Executive Director|51/51.0.0|110000|budget
+@colleges
+Michael Amiridis|President, University Of South Carolina|20A/*|440230|db
+David Cole|President, Medical University Of South Carolina|23/*|375950|db
+Benjamin Ayers|President, Clemson University|14/*|329423|db
+Andrew Hsu|President, College Of Charleston|15/*|320500|db
+James Winebrake|President, Coastal Carolina University|16/*|320000|db
+Edward Serna|President, Winthrop University|21/*|309588|db
+Fred Carter|President, Francis Marion University|17/*|307386|db
+Kenneth McKenzie|President, The Citadel|13/*|300000|db
+Richard Cosentino|President, Lander University|18/*|279442|db
+Alexander Conyers|President, South Carolina State University|19/*|340919|budget
+Gregory Mikota|President, Spartanburg Community College|25|257250|db
+Lawrence Miller|President, Greenville Technical College|25|250000|db
+Vicky Wood|President, Trident Technical College|25|250000|db
+Gregory Little|President, Midlands Technical College|25|249729|db
+Hope Rivers|President, Piedmont Technical College|25|247275|db
+Stacey Moore|President, York Technical College|25|246226|db
+Walter Tobin|President, Orangeburg-Calhoun Technical College|25|240108|db
+Jennifer Wilbanks|President, Central Carolina Technical College|25|240000|db
+Galen DeHay|President, Tri-County Technical College|25|239850|db
+Forest Mahan|President, Aiken Technical College|25|232000|db
+Laurie Boeding|President, Technical College Of The Lowcountry|25|220000|db
+Patricia Lee|President, Williamsburg Technical College|25|201018|db
+Eric Brown|President, Denmark Technical College|25|180000|db
+Melissa Frank Alston|President, Northeastern Technical College|25|180000|db
+@deputies
+Lindsey Kremlick|Deputy Director|93|261166|db
+Ashlie Lancaster|Deputy Director|93|257238|db
+Karen Wingo|Deputy Director|93|213345|db
+Karen Rumfelt|Deputy Director|93|198461|db
+Nolan Wiggins|Deputy Director|93|174155|db
+Randall Johnson|Deputy Director|25|235798|db
+Bradly Neese|Deputy Director|25|234402|db
+Khushru Tata|Deputy Director|25|212187|db
+Rosline Sumpter|Deputy Director|25|211958|db
+Kandy Peacock|Deputy Director|25|205760|db
+Kelly Steinhilper|Deputy Director|25|177984|db
+Amanda Richardson|Deputy Director|25|164216|db
+Versie Bellamy|Deputy Director|34|232263|db
+Brandon Koehler|Deputy Director|34|224400|db
+Denise Forbes|Deputy Director|34|220000|db
+Deborah Blalock|Deputy Director|34|216168|db
+Jason Edwards|Deputy Director|34|182713|db
+Courtney Crosby|Deputy Director|34|179383|db
+Karl McCottry|Deputy Director|84|224945|db
+Jennifer Necker|Deputy Director|84|196761|db
+Leah Quattlebaum|Deputy Director|84|196761|db
+Dennis Patterson|Deputy Director|65|219300|db
+Christopher Kunkle|Deputy Director|65|186740|db
+Wallis Sternenberg|Deputy Director|65|171666|db
+Lisa Engram|Deputy Director|65|167550|db
+Dawn Barton|Deputy Director|38|202668|db
+Don Grant|Deputy Director|38|191889|db
+Amber Gillum|Deputy Director|38|171662|db
+Melissa Simmons|Deputy Director|98|199144|db
+Daniel Breazeale|Deputy Director|98|190944|db
+Cynthia Dannels|Deputy Director|98|185042|db
+Darbi Church|Deputy Director|31|196372|db
+Gwendolyn Thompson|Deputy Director|31|178605|db
+Meredith Cleland|Deputy Director|109|190761|db
+Caroline Overcash|Deputy Director|109|167151|db
+Christopher Williamson|Deputy Director|63|187156|db
+Michael Oliver|Deputy Director|63|172086|db
+Dwayne Wilson|Deputy Director|63|161842|db
+Henry Porter|Deputy Director|55|186976|db
+Jennifer Hughes|Deputy Director|55|177980|db
+Laura Smoak|Deputy Director|108|184564|db
+Deirdra Singleton|Deputy Director|33|182194|db
+Pearline Threatt|Deputy Director|33|181606|db
+Lawrence Livingston|Deputy Director|33|180398|db
+Alexander Frampton|Deputy Director|47|175527|db
+Tyler Brown|Deputy Director|47|163200|db
+James Dillman|Deputy Director|47|163200|db
+Paul Famolari|Deputy Director|83|163200|db
+Ernest Brown Jr.|Deputy Director|67|161262|db
+Chenelle Okoro|Deputy Director|67|161160|db
+Rhonda Holman|Deputy Director|67|154288|db
+Jennifer Loschiavo|Deputy Director|67|150732|db
+Toni Vanlue|Deputy Director|67|111772|db
+Thomas Patton|Deputy Director|43|160442|db
+Peggy Murvin|Deputy Director|66|159086|db
+Molly Leake|Deputy Director|66|156841|db
+Virginia Anderson|Deputy Director|66|146754|db
+Kensey Evans|Deputy Director|66|144719|db
+Susan Boone|Deputy Director|81|156654|db
+Brian Carlson|Deputy Director|82|155669|db
+Steven Farrell|Deputy Director|82|155669|db
+Karl McClary|Deputy Director|82|155669|db
+Lauren Phillips|Deputy Director|82|155669|db
+Courtney Saxon|Deputy Director|82|155669|db
+Adam Wagnblas|Deputy Director|82|155669|db
+Christopher Barton|Deputy Director|82|146568|db
+Diane Cooper|Deputy Director|78|150053|db
+Ryan Basnett|Deputy Director|78|144024|db
+Derrick Brown|Deputy Director|78|136222|db
+Karl Bitzky|Deputy Director|78|136156|db
+Brian Petrano|Deputy Director|94|129540|db
+Robert Cook|Deputy Director|59|207796|db
+Todd Atwater|Deputy Director|1|188700|db
+Laura Bayne|Deputy Director|1|166582|db
+Virgie Chambers|Deputy Director|1|166582|db
+Abbey Duggins|Deputy Director|1|166582|db
+Kendra Miller Hunt|Deputy Director|1|166582|db
+Ian Headley|Deputy Director|1|166360|db
+Derek Underwood|Deputy Director|44|179989|db
+Jonathan Leach|Deputy Director|44|176868|db
+Aaron Wood|Deputy Director|44|173746|db
+Kathy Johnson|Deputy Director|97|168616|db
+Michael Moore|Deputy Director|97|163826|db
+Paul Koch|Chief Of Staff|93|279015|db
+Melissa Dunlap|Chief Of Staff|96|232976|db
+William Young|Chief Of Staff|59|226623|db
+Whitney Michael|Chief Of Staff|59|145000|db
+Ashely Teasdel|Chief Of Staff|50|225930|db
+Mark Barnes|Chief Of Staff|98|212160|db
+Karla Buru|Chief Of Staff|31|206994|db
+Rebecca Gunnlaugsson|Chief Of Staff|1|201202|db
+Shannon Bobertz|Chief Of Staff|47|192637|db
+Michael Brittingham|Chief Of Staff|83|180847|db
+Christine Wallace|Chief Of Staff|67|171666|db
+Robert Bailes|Chief Of Staff|82|165000|db
+William Lee|Chief Of Staff|65|162707|db
+Joseph McLamb|Chief Of Staff|101|147949|db
+LaDara DePugh|Chief Of Staff|41|135093|db
+Mark Plowden|Governor's Office Staff|92A|239700|db
+William Lambert|Governor's Office Staff|92A|238653|db
+Leigh Lemoine|Governor's Office Staff|92A|190802|db
+Melanie Barton|Governor's Office Staff|92A|188700|db
+Lauren Ashley Shuster|Governor's Office Staff|92A|183600|db
+Tyra McBride|Governor's Office Staff|92A|168300|db
+Erica Shedd|Governor's Office Staff|92A|139624|db
+Grant Majors|Governor's Office Staff|92A|125000|db
+Jonathan Eckstrom|Governor's Office Staff|92A|104437|db
+@commissioners
+Justin Williams|Chairman|72/72.0.1|216657|db
+Florence Belser|Commissioner|72/72.0.2|214449|db
+Henry Britt|Commissioner|72/72.0.2|214449|db
+Stephen Caston|Commissioner|72/72.0.2|214449|db
+Eugene Hennelly|Commissioner|72/72.0.2|214449|db
+Delton Powers|Commissioner|72/72.0.2|214449|db
+Swain Whitfield|Commissioner|72/72.0.2|214449|db
+Thomas Beck|Chairman|74/74.1.0.0|198181|db
+Richard Campbell II|Commissioner|74/74.1.0.1|192407|db
+John Coggiola|Commissioner|74/74.1.0.1|192407|db
+Cynthia Dooley|Commissioner|74/74.1.0.1|192407|db
+Melody James|Commissioner|74/74.1.0.1|192407|db
+Henry McCaskill|Commissioner|74/74.1.0.1|192407|db
+Deidra Byrd|Commissioner|74/74.1.0.1|188635|db
+@courts
+John W. Kittredge|Chief Justice, Supreme Court|57/57.0.0.0|245286|budget
+George C. James Jr.|Associate Justice, Supreme Court|57/57.0.0.1|233606|budget
+D. Garrison Hill|Associate Justice, Supreme Court|57/57.0.0.1|233606|budget
+Letitia H. Verdin|Associate Justice, Supreme Court|57/57.0.0.1|233606|budget
+-|Associate Justice, Supreme Court (Seat Vacant)|57/57.0.0.1|233606|budget
+H. Bruce Williams|Chief Judge, Court Of Appeals|57/57.1.0|231269|budget
+Paula H. Thomas|Judge, Court Of Appeals|57/57.1.1|227765|budget
+Aphrodite K. Konduros|Judge, Court Of Appeals|57/57.1.1|227765|budget
+John D. Geathers|Judge, Court Of Appeals|57/57.1.1|227765|budget
+Stephanie P. McDonald|Judge, Court Of Appeals|57/57.1.1|227765|budget
+Blake A. Hewitt|Judge, Court Of Appeals|57/57.1.1|227765|budget
+Jerry D. Vinson Jr.|Judge, Court Of Appeals|57/57.1.1|227765|budget
+Matthew Price Turner|Judge, Court Of Appeals|57/57.1.1|227765|budget
+Kristi F. Curtis|Judge, Court Of Appeals|57/57.1.1|227765|budget
+-|Chief Judge, Administrative Law Court|58/58.0.0|199731|budget
+David M. Pascoe Jr.|Solicitor, First Circuit|60/60.1.0|221925|budget
+Bill Weeks|Solicitor, Second Circuit|60/60.1.0|221925|budget
+Ernest A. Finney III|Solicitor, Third Circuit|60/60.1.0|221925|budget
+Paul M. Burch Jr.|Solicitor, Fourth Circuit|60/60.1.0|221925|budget
+Byron E. Gipson|Solicitor, Fifth Circuit|60/60.1.0|221925|budget
+Randy E. Newman Jr.|Solicitor, Sixth Circuit|60/60.1.0|221925|budget
+Barry J. Barnette|Solicitor, Seventh Circuit|60/60.1.0|221925|budget
+David M. Stumbo|Solicitor, Eighth Circuit|60/60.1.0|221925|budget
+Scarlett Wilson|Solicitor, Ninth Circuit|60/60.1.0|221925|budget
+Micah E. Black|Solicitor, Tenth Circuit|60/60.1.0|221925|budget
+S. Richardson Hubbard III|Solicitor, Eleventh Circuit|60/60.1.0|221925|budget
+Edgar L. Clements III|Solicitor, Twelfth Circuit|60/60.1.0|221925|budget
+Cindy S. Crick|Solicitor, Thirteenth Circuit|60/60.1.0|221925|budget
+Isaac M. Stone III|Solicitor, Fourteenth Circuit|60/60.1.0|221925|budget
+Jimmy A. Richardson|Solicitor, Fifteenth Circuit|60/60.1.0|221925|budget
+Kevin S. Brackett|Solicitor, Sixteenth Circuit|60/60.1.0|221925|budget
+Pierce L. Wehman|Public Defender, First Circuit|61/61.2.0|221925|budget
+D. Grant Gibbons|Public Defender, Second Circuit|61/61.2.0|221925|budget
+Edgar R. Donnald Jr.|Public Defender, Third Circuit|61/61.2.0|221925|budget
+Nathan R. Scales|Public Defender, Fourth Circuit|61/61.2.0|221925|budget
+Fielding Pringle|Public Defender, Fifth Circuit|61/61.2.0|221925|budget
+William Frick|Public Defender, Sixth Circuit|61/61.2.0|221925|budget
+Michael D. Morin|Public Defender, Seventh Circuit|61/61.2.0|221925|budget
+Chelsea B. McNeill|Public Defender, Eighth Circuit|61/61.2.0|221925|budget
+Cameron Blazer|Public Defender, Ninth Circuit|61/61.2.0|221925|budget
+Jennifer Johnson|Public Defender, Tenth Circuit|61/61.2.0|221925|budget
+Sarah H. Mauldin|Public Defender, Eleventh Circuit|61/61.2.0|221925|budget
+Scott Floyd|Public Defender, Twelfth Circuit|61/61.2.0|221925|budget
+Mindy Lipinski|Public Defender, Thirteenth Circuit|61/61.2.0|221925|budget
+Stephanie Smart-Gittings|Public Defender, Fourteenth Circuit|61/61.2.0|221925|budget
+Ronald W. Hazzard|Public Defender, Fifteenth Circuit|61/61.2.0|221925|budget
+B.J. Barrowclough|Public Defender, Sixteenth Circuit|61/61.2.0|221925|budget
+@legislature
+Thomas C. Alexander|Senator, District 1 (R)|91A/91A.0.0|10400|budget
+Thomas C. Alexander|President Of The Senate, Additional Pay|91A/91A.0.1|11000|budget
+Rex F. Rice|Senator, District 2 (R)|91A/91A.0.0|10400|budget
+Richard J. Cash|Senator, District 3 (R)|91A/91A.0.0|10400|budget
+Michael W. Gambrell|Senator, District 4 (R)|91A/91A.0.0|10400|budget
+Tom Corbin|Senator, District 5 (R)|91A/91A.0.0|10400|budget
+Jason Elliott|Senator, District 6 (R)|91A/91A.0.0|10400|budget
+Karl B. Allen|Senator, District 7 (D)|91A/91A.0.0|10400|budget
+Ross Turner|Senator, District 8 (R)|91A/91A.0.0|10400|budget
+Danny Verdin III|Senator, District 9 (R)|91A/91A.0.0|10400|budget
+Billy Garrett|Senator, District 10 (R)|91A/91A.0.0|10400|budget
+Josh Kimbrell|Senator, District 11 (R)|91A/91A.0.0|10400|budget
+Lee Bright|Senator, District 12 (R)|91A/91A.0.0|10400|budget
+Shane R. Martin|Senator, District 13 (R)|91A/91A.0.0|10400|budget
+Harvey S. Peeler Jr.|Senator, District 14 (R)|91A/91A.0.0|10400|budget
+James Burns|Senator, District 15 (R)|91A/91A.0.0|10400|budget
+Michael Johnson|Senator, District 16 (R)|91A/91A.0.0|10400|budget
+Everett Stubbs|Senator, District 17 (R)|91A/91A.0.0|10400|budget
+Ronnie W. Cromer|Senator, District 18 (R)|91A/91A.0.0|10400|budget
+Tameika Isaac Devine|Senator, District 19 (D)|91A/91A.0.0|10400|budget
+Ed Sutton|Senator, District 20 (D)|91A/91A.0.0|10400|budget
+Darrell Jackson|Senator, District 21 (D)|91A/91A.0.0|10400|budget
+Overture Walker|Senator, District 22 (D)|91A/91A.0.0|10400|budget
+Carlisle Kennedy|Senator, District 23 (R)|91A/91A.0.0|10400|budget
+Tom R. Young Jr.|Senator, District 24 (R)|91A/91A.0.0|10400|budget
+A. Shane Massey|Senator, District 25 (R)|91A/91A.0.0|10400|budget
+Russell L. Ott|Senator, District 26 (D)|91A/91A.0.0|10400|budget
+Allen Blackmon|Senator, District 27 (R)|91A/91A.0.0|10400|budget
+Greg Hembree|Senator, District 28 (R)|91A/91A.0.0|10400|budget
+JD Chaplin|Senator, District 29 (R)|91A/91A.0.0|10400|budget
+Kent M. Williams|Senator, District 30 (D)|91A/91A.0.0|10400|budget
+Mike Reichenbach|Senator, District 31 (R)|91A/91A.0.0|10400|budget
+Ronnie A. Sabb|Senator, District 32 (D)|91A/91A.0.0|10400|budget
+Luke A. Rankin|Senator, District 33 (R)|91A/91A.0.0|10400|budget
+Stephen L. Goldfinch|Senator, District 34 (R)|91A/91A.0.0|10400|budget
+Jeffrey R. Graham|Senator, District 35 (D)|91A/91A.0.0|10400|budget
+Jeff Zell|Senator, District 36 (R)|91A/91A.0.0|10400|budget
+Larry Grooms|Senator, District 37 (R)|91A/91A.0.0|10400|budget
+Sean M. Bennett|Senator, District 38 (R)|91A/91A.0.0|10400|budget
+Tom Fernandez|Senator, District 39 (R)|91A/91A.0.0|10400|budget
+Brad Hutto|Senator, District 40 (D)|91A/91A.0.0|10400|budget
+Matt Leber|Senator, District 41 (R)|91A/91A.0.0|10400|budget
+Deon T. Tedder|Senator, District 42 (D)|91A/91A.0.0|10400|budget
+Chip Campsen III|Senator, District 43 (R)|91A/91A.0.0|10400|budget
+Brian Adams|Senator, District 44 (R)|91A/91A.0.0|10400|budget
+Margie Bright Matthews|Senator, District 45 (D)|91A/91A.0.0|10400|budget
+Tom Davis|Senator, District 46 (R)|91A/91A.0.0|10400|budget
+William R. "Bill" Whitmire|Representative, District 1 (R)|91B/91B.0.2|10400|budget
+Adam L. Duncan|Representative, District 2 (R)|91B/91B.0.2|10400|budget
+Phillip Bowers|Representative, District 3 (R)|91B/91B.0.2|10400|budget
+Clay C. Counts|Representative, District 4 (R)|91B/91B.0.2|10400|budget
+Neal A. Collins|Representative, District 5 (R)|91B/91B.0.2|10400|budget
+April Cromer|Representative, District 6 (R)|91B/91B.0.2|10400|budget
+Thomas Lee Gilreath|Representative, District 7 (R)|91B/91B.0.2|10400|budget
+Donald G. "Don" Chapman|Representative, District 8 (R)|91B/91B.0.2|10400|budget
+Richard Blake Sanders|Representative, District 9 (R)|91B/91B.0.2|10400|budget
+Thomas E. Beach|Representative, District 10 (R)|91B/91B.0.2|10400|budget
+Craig A. Gagnon|Representative, District 11 (R)|91B/91B.0.2|10400|budget
+Jumelle T Brooks|Representative, District 12 (D)|91B/91B.0.2|10400|budget
+John R. McCravy III|Representative, District 13 (R)|91B/91B.0.2|10400|budget
+Richard L. "Rick" Shealy|Representative, District 14 (R)|91B/91B.0.2|10400|budget
+JA Moore|Representative, District 15 (D)|91B/91B.0.2|10400|budget
+Mark N. Willis|Representative, District 16 (R)|91B/91B.0.2|10400|budget
+James Mikell "Mike" Burns|Representative, District 17 (R)|91B/91B.0.2|10400|budget
+T. Alan Morgan Jr.|Representative, District 18 (R)|91B/91B.0.2|10400|budget
+Patrick B. Haddon|Representative, District 19 (R)|91B/91B.0.2|10400|budget
+Stephen D. Frank|Representative, District 20 (R)|91B/91B.0.2|10400|budget
+Dianne Mitchell|Representative, District 21 (R)|91B/91B.0.2|10400|budget
+Paul B. Wickensimer|Representative, District 22 (R)|91B/91B.0.2|10400|budget
+Chandra E. Dillard|Representative, District 23 (D)|91B/91B.0.2|10400|budget
+Bruce W. Bannister|Representative, District 24 (R)|91B/91B.0.2|10400|budget
+Wendell K. Jones|Representative, District 25 (D)|91B/91B.0.2|10400|budget
+David Martin|Representative, District 26 (R)|91B/91B.0.2|10400|budget
+David Vaughan|Representative, District 27 (R)|91B/91B.0.2|10400|budget
+William C. "Chris" Huff|Representative, District 28 (R)|91B/91B.0.2|10400|budget
+Dennis C. Moss|Representative, District 29 (R)|91B/91B.0.2|10400|budget
+M. Brian Lawson|Representative, District 30 (R)|91B/91B.0.2|10400|budget
+Rosalyn D. Henderson-Myers Ph.D.|Representative, District 31 (D)|91B/91B.0.2|10400|budget
+W. Scott Montgomery IV|Representative, District 32 (R)|91B/91B.0.2|10400|budget
+Travis A. Moore|Representative, District 33 (R)|91B/91B.0.2|10400|budget
+Sarita L. Edgerton|Representative, District 34 (R)|91B/91B.0.2|10400|budget
+William M. "Bill" Chumley|Representative, District 35 (R)|91B/91B.0.2|10400|budget
+Robert J. "Rob" Harris|Representative, District 36 (R)|91B/91B.0.2|10400|budget
+Steven Wayne Long|Representative, District 37 (R)|91B/91B.0.2|10400|budget
+Josiah Magnuson|Representative, District 38 (R)|91B/91B.0.2|10400|budget
+Cally R. "Cal" Forrest Jr.|Representative, District 39 (R)|91B/91B.0.2|10400|budget
+Joseph S. "Joe" White|Representative, District 40 (R)|91B/91B.0.2|10400|budget
+Annie E. McDaniel|Representative, District 41 (D)|91B/91B.0.2|10400|budget
+Leon D. "Doug" Gilliam|Representative, District 42 (R)|91B/91B.0.2|10400|budget
+Thomas R. "Randy" Ligon|Representative, District 43 (R)|91B/91B.0.2|10400|budget
+Mike M. Neese|Representative, District 44 (R)|91B/91B.0.2|10400|budget
+Brandon Newton|Representative, District 45 (R)|91B/91B.0.2|10400|budget
+Heath Sessions|Representative, District 46 (R)|91B/91B.0.2|10400|budget
+Thomas E. "Tommy" Pope|Representative, District 47 (R)|91B/91B.0.2|10400|budget
+Brandon E. Guffey|Representative, District 48 (R)|91B/91B.0.2|10400|budget
+John C. King|Representative, District 49 (D)|91B/91B.0.2|10400|budget
+Keishan M. Scott|Representative, District 50 (D)|91B/91B.0.2|10400|budget
+J. David Weeks|Representative, District 51 (D)|91B/91B.0.2|10400|budget
+Malcolm Taylor|Representative, District 52 (D)|91B/91B.0.2|10400|budget
+Richard L. "Richie" Yow|Representative, District 53 (R)|91B/91B.0.2|10400|budget
+Jason Luck|Representative, District 54 (D)|91B/91B.0.2|10400|budget
+Jackie E. "Coach" Hayes|Representative, District 55 (D)|91B/91B.0.2|10400|budget
+Timothy A. "Tim" McGinnis|Representative, District 56 (R)|91B/91B.0.2|10400|budget
+Cynthia O. Ford|Representative, District 57 (D)|91B/91B.0.2|10400|budget
+Jeffrey E. "Jeff" Johnson|Representative, District 58 (R)|91B/91B.0.2|10400|budget
+Terry Alexander|Representative, District 59 (D)|91B/91B.0.2|10400|budget
+Phillip D. Lowe|Representative, District 60 (R)|91B/91B.0.2|10400|budget
+Carla M. Schuessler|Representative, District 61 (R)|91B/91B.0.2|10400|budget
+Robert Q. Williams|Representative, District 62 (D)|91B/91B.0.2|10400|budget
+Wallace H. "Jay" Jordan Jr.|Representative, District 63 (R)|91B/91B.0.2|10400|budget
+Michele Demery|Representative, District 64 (D)|91B/91B.0.2|10400|budget
+Cody T. Mitchell|Representative, District 65 (R)|91B/91B.0.2|10400|budget
+Heather Hart|Representative, District 66 (D)|91B/91B.0.2|10400|budget
+G. Murrell Smith Jr.|Representative, District 67 (R)|91B/91B.0.2|10400|budget
+Heather Ammons Crawford|Representative, District 68 (R)|91B/91B.0.2|10400|budget
+Chris Wooten|Representative, District 69 (R)|91B/91B.0.2|10400|budget
+Robert T. Reese|Representative, District 70 (D)|91B/91B.0.2|10400|budget
+Nathan Ballentine|Representative, District 71 (R)|91B/91B.0.2|10400|budget
+Seth Rose|Representative, District 72 (D)|91B/91B.0.2|10400|budget
+Christopher R. "Chris" Hart|Representative, District 73 (D)|91B/91B.0.2|10400|budget
+J. Todd Rutherford|Representative, District 74 (D)|91B/91B.0.2|10400|budget
+Heather Bauer|Representative, District 75 (D)|91B/91B.0.2|10400|budget
+Leon Howard|Representative, District 76 (D)|91B/91B.0.2|10400|budget
+Kambrell H. Garvin|Representative, District 77 (D)|91B/91B.0.2|10400|budget
+Beth E. Bernstein|Representative, District 78 (D)|91B/91B.0.2|10400|budget
+Hamilton R. Grant|Representative, District 79 (D)|91B/91B.0.2|10400|budget
+Kathy D. Landing|Representative, District 80 (R)|91B/91B.0.2|10400|budget
+Charles V. Hartz|Representative, District 81 (R)|91B/91B.0.2|10400|budget
+William "Bill" Clyburn|Representative, District 82 (D)|91B/91B.0.2|10400|budget
+William M. "Bill" Hixon|Representative, District 83 (R)|91B/91B.0.2|10400|budget
+Melissa Lackey Oremus|Representative, District 84 (R)|91B/91B.0.2|10400|budget
+John Gregory "Jay" Kilmartin|Representative, District 85 (R)|91B/91B.0.2|10400|budget
+Tommy Paradise|Representative, District 86 (R)|91B/91B.0.2|10400|budget
+Paula Rawl Calhoon|Representative, District 87 (R)|91B/91B.0.2|10400|budget
+John T. Lastinger Jr.|Representative, District 88 (R)|91B/91B.0.2|10400|budget
+Joseph "Joe" Madge|Representative, District 89 (D)|91B/91B.0.2|10400|budget
+Justin T. Bamberg|Representative, District 90 (D)|91B/91B.0.2|10400|budget
+Lonnie Hosey|Representative, District 91 (D)|91B/91B.0.2|10400|budget
+Byron D. Walters|Representative, District 92 (D)|91B/91B.0.2|10400|budget
+Jerry N. Govan Jr.|Representative, District 93 (D)|91B/91B.0.2|10400|budget
+Gil Gatch|Representative, District 94 (R)|91B/91B.0.2|10400|budget
+Gilda Cobb-Hunter|Representative, District 95 (D)|91B/91B.0.2|10400|budget
+Hunter N. Hackett|Representative, District 96 (R)|91B/91B.0.2|10400|budget
+Robby Robbins|Representative, District 97 (R)|91B/91B.0.2|10400|budget
+Sonja Ogletree-Satani|Representative, District 98 (D)|91B/91B.0.2|10400|budget
+Jarrod K. Brooks|Representative, District 99 (R)|91B/91B.0.2|10400|budget
+Sylleste H. Davis|Representative, District 100 (R)|91B/91B.0.2|10400|budget
+Roger K. Kirby|Representative, District 101 (D)|91B/91B.0.2|10400|budget
+Sidney M. "Montez" Aiken|Representative, District 102 (D)|91B/91B.0.2|10400|budget
+Carl L. Anderson|Representative, District 103 (D)|91B/91B.0.2|10400|budget
+William H. Bailey|Representative, District 104 (R)|91B/91B.0.2|10400|budget
+Kevin Hardee|Representative, District 105 (R)|91B/91B.0.2|10400|budget
+Thomas Duval "Val" Guest Jr.|Representative, District 106 (R)|91B/91B.0.2|10400|budget
+T. Case Brittain Jr.|Representative, District 107 (R)|91B/91B.0.2|10400|budget
+Lee Hewitt|Representative, District 108 (R)|91B/91B.0.2|10400|budget
+Tiffany R. Spann-Wilder|Representative, District 109 (D)|91B/91B.0.2|10400|budget
+Thomas F. "Tom" Hartnett Jr.|Representative, District 110 (R)|91B/91B.0.2|10400|budget
+Wendell G. Gilliard|Representative, District 111 (D)|91B/91B.0.2|10400|budget
+Joseph M. "Joe" Bustos|Representative, District 112 (R)|91B/91B.0.2|10400|budget
+Courtney S. Waters|Representative, District 113 (D)|91B/91B.0.2|10400|budget
+Gary S. Brewer Jr.|Representative, District 114 (R)|91B/91B.0.2|10400|budget
+Nick Uricchio|Representative, District 115 (D)|91B/91B.0.2|10400|budget
+Clay Middleton|Representative, District 116 (D)|91B/91B.0.2|10400|budget
+Jordan S. Pace|Representative, District 117 (R)|91B/91B.0.2|10400|budget
+William G. "Bill" Herbkersman|Representative, District 118 (R)|91B/91B.0.2|10400|budget
+Leonidas E. "Leon" Stavrinakis|Representative, District 119 (D)|91B/91B.0.2|10400|budget
+Wm. J. Newton|Representative, District 120 (R)|91B/91B.0.2|10400|budget
+Shannon N. DeLoach|Representative, District 121 (D)|91B/91B.0.2|10400|budget
+Korey L. Williams|Representative, District 122 (D)|91B/91B.0.2|10400|budget
+Jeff Bradley|Representative, District 123 (R)|91B/91B.0.2|10400|budget
+Shannon S. Erickson|Representative, District 124 (R)|91B/91B.0.2|10400|budget
+@top
+Shane Beamer|Coach|20A|2700000|db
+Dawn Staley|Coach|20A|2100000|db
+Kendal Briles|Coach|20A|2000000|db
+Jeremiah Donati|Athletics Director|20A|2000000|db
+Clayton White|Coach|20A|2000000|db
+Lamont Paris|Coach|20A|1300000|db
+Jamie Dwyer|Professor|20A|1100000|db
+Torrian Gray|Coach|20A|1000000|db
+John Groce|Coach|15|850000|db
+Ryan Beard|Coach|16|800000|db
+D. Tanner|Athletics Administrator|20A|800000|db
+Stanley Drayton|Coach|20A|775000|db
+Shawn Elliott|Coach|20A|775000|db
+Randall Clements|Coach|20A|725000|db
+Michael Hitchcock|Chief Investment Officer|99|698800|db
+Deion Barnes|Coach|20A|675000|db
+Michael Furrey|Coach|20A|650000|db
+Bryan Moore|Investment Staff|99|571483|db
+Brian Voss|Vice President|14|552245|db
+Travian Robertson|Coach|20A|550000|db
+Robert Jones|Professor|14|549312|db
+Wendy York|Dean|14|546210|db
+Jonathan Smith|Senior Vice President|14|545700|db
+William Hood|Attorney|14|545341|db
+Michelle Dodenhoff|Vice President|20A|539083|db

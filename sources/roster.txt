@@ -1,0 +1,104 @@
+# State employees by agency, November 30, 2026 (full-time-equivalent positions filled)
+# https://www.admin.sc.gov/sites/admin/files/Documents/OED/State_Employees_by_Agency.pdf
+# agency | budget sections | employees
+Adjutant General | 100 | 128
+Aiken Technical College | 25 | 130
+Arts Commission | 28 | 27
+Attorney General | 59 | 288
+Behavioral Health & Dev Disab | 34 | 4626
+Central Carolina Technical College | 25 | 189
+Clemson | 14,45 | 4287
+Coastal Carolina | 16 | 1499
+Community Advancement & Engagement | 71 | 27
+Commission for the Blind | 39 | 110
+Higher Education Commission | 11 | 45
+Indigent Defense | 61 | 62
+Confederate Relic Room | 30 | 6
+Denmark Technical College | 25 | 65
+Administration | 93 | 535
+Agriculture | 44 | 250
+Commerce | 50 | 102
+Corrections | 65 | 3800
+Education | 1 | 862
+Insurance | 78 | 100
+Motor Vehicles | 82 | 1280
+Natural Resources | 47 | 956
+Public Health | 31 | 1751
+Public Safety | 63 | 1267
+Revenue | 109 | 716
+Social Services | 38 | 4594
+Transportation | 84 | 3885
+Aging | 40 | 55
+Archives & History | 26 | 38
+Children's Advocacy | 41 | 230
+Consumer Affairs | 80 | 43
+Employment & Workforce | 83 | 697
+Environmental Services | 55 | 1180
+HHS | 33 | 1317
+Parks Rec & Tourism | 49 | 431
+Probation Parole & Pardon | 66 | 717
+Veterans' Affairs | 101 | 75
+ETV | 8 | 142
+Election Commission | 102 | 62
+Ethics | 110 | 20
+Financial Institutions | 79 | 46
+First Steps | 2 | 60
+Florence-Darlington Technical College | 25 | 204
+Forestry | 43 | 357
+Francis Marion | 17 | 493
+Gov School Arts & Humanities | 9 | 107
+Gov School Science & Math | 10 | 106
+Governor's Office | 92A | 18
+Governor's Mansion & Grounds | 92C | 6
+SLED | 62 | 729
+Greenville Technical College | 25 | 713
+Tuition Grants | 12 | 4
+Horry-Georgetown Technical College | 25 | 391
+Housing Authority | 42 | 136
+Human Affairs | 70 | 52
+John de la Howe | 7 | 71
+LLR | 81 | 435
+Lander | 18 | 500
+Law Enforcement Training | 64 | 126
+MUSC | 23,24 | 4077
+Midlands Technical College | 25 | 617
+Museum Commission | 29 | 62
+Northeastern Technical College | 25 | 82
+Inspector General | 94 | 16
+Resilience | 92D | 64
+Comptroller | 97 | 31
+Treasurer | 98 | 76
+Orangeburg-Calhoun Technical College | 25 | 152
+Patriots Point | 52 | 61
+Piedmont Technical College | 25 | 291
+Procurement Review Panel | 111 | 2
+PEBA | 108 | 264
+PSC | 72 | 35
+Retirement Investment Commission | 99 | 41
+Revenue & Fiscal Affairs | 103 | 57
+Rural Infrastructure | 54 | 17
+Conservation Bank | 53 | 3
+Aeronautics | 87 | 11
+Juvenile Justice | 67 | 1136
+School for Deaf & Blind | 6 | 280
+Sea Grant | 48 | 21
+Secretary of State | 96 | 37
+Spartanburg Community College | 25 | 402
+State Accident Fund | 75 | 73
+State Auditor | 105 | 52
+SFAA | 104 | 127
+State Library | 27 | 48
+State Board Office | 25 | 136
+Technical College Of The Lowcountry | 25 | 148
+Citadel | 13 | 630
+Infrastructure Bank | 85 | 4
+Tri-County Technical College | 25 | 379
+Trident Technical College | 25 | 639
+Charleston | 15 | 1371
+USC | 20A,20B,20C,20D,20E,20F,20G,20H | 6953
+Vocational Rehabilitation | 32 | 909
+Wil Lou Gray | 5 | 86
+Williamsburg Technical College | 25 | 65
+Winthrop | 21 | 611
+Workers' Comp | 74 | 47
+York Technical College | 25 | 293
