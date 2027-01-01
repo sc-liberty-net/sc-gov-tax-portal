@@ -18,9 +18,9 @@ const root=path.join(__dirname,'..'),svg=fs.readFileSync(root+'/src/icon.svg','u
 .card p{position:absolute;left:72px;top:400px;width:800px;margin:0;font-size:36px;line-height:1.35;color:#fff}
 .card .d{position:absolute;left:0;right:0;bottom:0;height:70px;background:#fff1cc;color:#3b2c00;display:flex;align-items:center;padding-left:72px;font-size:28px}
 </style><div class="card"><svg class="map" viewBox="-3900 -1500 5200 2427" preserveAspectRatio="xMidYMid slice">${art}</svg><div class="sh"></div>
-<div class="br">${svg}<span><b>Voluntary</b> Tax Portal</span></div><h1>Choose where your taxes go</h1>
+<div class="br">${svg}<span><b>Voluntary</b> Tax Portal</span></div><h1>Choose Where Your Taxes Go</h1>
 <p>From a whole state department down to the block in front of your house.</p>
-<div class="d"><span><b>Demonstration only.</b> Not a State of South Carolina website.</span></div></div>`;
+<div class="d"><span><b>Demonstration Only.</b> Not a State of South Carolina website.</span></div></div>`;
   },svg);
   await p.evaluate(()=>document.fonts.ready);
   await p.screenshot({path:root+'/preview.png'});

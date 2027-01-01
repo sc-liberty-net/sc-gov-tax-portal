@@ -1,6 +1,6 @@
 """Build src/data.json from the parsed budget, the sc.gov agency directory and SCDOT's public road layers."""
 import json,re,sys,difflib
-raw,agf,roads1,roads2,out=sys.argv[1:6]
+raw,agf,out=sys.argv[1:4]
 S=json.load(open(raw));AG=json.load(open(agf))
 ROM=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII','XVIII','XIX','XX','XXI','XXII','XXIII','XXIV','XXV','XXVI','XXVII','XXVIII','XXIX','XXX']
 KEEP={'SC','USC','EIA','EEDA','EAA','SCDOT','IT','II','III','IV','DNA','K-12','HIV','AIDS','SLED','DMV','STEM','ADA','EMS','TERI','PORS','SCRS','JSRS','OPEB','CDC','WIC','TANF','SNAP','ETV','CPIP','SFAA','SIB','MUSC','AHEC','FTE','GSSM','DSS','DHEC','DDSN','DOT','DJJ','PSA','LEAP','ANG','VR','HOPE','LIFE','SREB','NBC','ERP','PRT','SCEIS','CDDN','CDL','CTC','VA','US','IDD','RTF','FMAP','BPI','TEFRA','PACE','MMA','DAODAS','SCGSAH','AP','IB','CDEPP','CERDEP','SCAHEC','ARPA','SCDE','FFA','CERRA','GED','EIA','SCHSL','ABC','DUI','CHIP','GPS','RIA','LEAD','HVAC','CDBG','HOME','ESRD','ICF/IID','CRNA','HASCI','SCIRF','NG','SCVRD','VOCA','ADEPT','APS','CPS','CJIS','CLTC','ECAC','EPSDT','MMIS','OCTC','ORS','OSCAP','OSHA','PTAP','PTSD','IMD','SDE','SIMT','SCBIO','SCCB','CWP','WTC','P360'}
@@ -20,7 +20,7 @@ def tc(t):
     for a,b in((r'^Alloc ','Allocation: '),(r'^Perm Impr ','Construction: '),(r'^Permanent Improvement Bridges','Construction: Bridges'),(r'\bSch District','School District'),(r'\bSchool Dist\b','School Districts'),(r'\bDrv\b','Driver'),(r'\bCnty\b','County'),(r'\bInst\b','Institutions'),(r'\bEngr\b','Engineering'),(r'\bAdmin\b','Administration'),(r'\bMgmt\b','Management'),(r'\bProj\b','Project'),(r'\bProg\b','Program')): w=re.sub(a,b,w)
     w=[w]
     return re.sub(r'\s+',' ',' '.join(w)).replace("Schl Dist","School Districts").replace("Virtualsc","VirtualSC").replace("Mcentire","McEntire").replace("Teachsc","TeachSC").replace("Cerdep","CERDEP").replace("Leg Dept -","Legislature:").replace("- the Senate","the Senate").replace("Governor's Off-State","Governor's Office -").replace("Office -","Office:").strip()
-AREAS=[('edu','Education'),('health','Health & Social Services'),('safety','Courts & Public Safety'),('roads','Roads & Transportation'),('land','Land, Water & Recreation'),('biz','Business & Regulation'),('culture','Arts, History & Culture'),('gov','Running the Government'),('debt','Debt, Reserves & Local Aid')]
+AREAS=[('edu','Education'),('health','Health & Social Services'),('safety','Courts & Public Safety'),('roads','Roads & Transportation'),('land','Land, Water, & Recreation'),('biz','Business & Regulation'),('culture','Arts, History, & Culture'),('gov','Running the Government'),('debt','Debt, Reserves, & Local Aid')]
 def area(i):
     n=int(re.match(r'\d+',i)[0])
     if n in(8,26,27,28,29,30,52): return 'culture'
@@ -90,26 +90,7 @@ hits=0
 for r in secs:
     a=norm(r['n']);best=max(AG,key=lambda x:len(a&norm(x['t']))/max(1,len(a|norm(x['t']))));sc=len(a&norm(best['t']))/max(1,len(a|norm(best['t'])))
     if sc>=.74 and best.get('d'): r['d']=re.sub(r'<[^>]+>','',best['d']).strip();r['u']=best['u'];hits+=1
-R=[];P=[]
-for f in(roads2,roads1):
-    d=open(f).read()
-    for ln in d.strip().split('\n'):
-        x=json.loads(ln);a=x['a']
-        if 'OBJECTID' in a: R.append((a,x['g']))
-        else: P.append(a)
-print('segments',len(R),'unique',len({a['OBJECTID'] for a,_ in R}),'project rows',len(P))
-pj={}
-for p in P: pj.setdefault(p['RouteLRS'],[]).append(p)
-seg=[];used={}
-for a,g in sorted(R,key=lambda z:(z[0]['STREET_NAM'],z[0]['ROUTE_LRS'],z[0]['BEG_MILEPO'])):
-    ids=[]
-    for p in pj.get(a['ROUTE_LRS'],[]):
-        if p['SegmentBeg']<a['END_MILEPO'] and p['SegmentEnd']>a['BEG_MILEPO']:
-            used[p['ProjectID']]={'n':p['ProjectNam'].strip(),'t':p['ProjectTyp'],'s':p['ProjectAct'],'y':p['CON_Year']}
-            if p['ProjectID'] not in ids: ids.append(p['ProjectID'])
-    nums=[a[k] for k in('LADD1','LADD2','RADD1','RADD2') if a[k]]
-    seg.append([a['OBJECTID'],tc(a['STREET_NAM'] or 'Unnamed road'),{'S-':'S-','US':'US ','SC':'SC ','I-':'I-'}.get(a['ROUTE_TYPE'],a['ROUTE_TYPE']+' ')+str(a['ROUTE_NUMB']),round(a['END_MILEPO']-a['BEG_MILEPO'],3),min(nums) if nums else 0,max(nums) if nums else 0,[[round(x,5),round(y,5)] for x,y in g] if not isinstance(g[0][0],list) else [[round(x,5),round(y,5)] for q in g for x,y in q],ids])
 T=sum(r['a'] for r in secs)
-json.dump({'total':T,'general':sum(r.get('g',0) for r in secs),'areas':AREAS,'secs':secs,'segs':seg,'proj':used},open(out,'w'),separators=(',',':'))
-print('total',T,'directory matches',hits,'projects on map',len(used),'missing desc',[r['n'] for r in secs if 'd' not in r])
+json.dump({'total':T,'general':sum(r.get('g',0) for r in secs),'areas':AREAS,'secs':secs},open(out,'w'),separators=(',',':'))
+print('total',T,'directory matches',hits,'missing desc',[r['n'] for r in secs if 'd' not in r])
 print(len(bad),*bad[:40],sep='\n')
