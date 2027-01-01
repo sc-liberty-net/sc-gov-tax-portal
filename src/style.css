@@ -54,6 +54,7 @@ input[type=number],input[type=search],input[type=text]{border:1px solid #8595a5;
 .block{background:var(--wash);border-radius:var(--r);padding:22px;margin-top:18px}.block .pay{justify-content:flex-start;margin:14px 0}
 /* employees */
 .row .nm{font-weight:700;font-size:17px}.tree .nm{font-size:inherit}.row .meta a{font-weight:400;font-size:inherit;text-decoration:underline}.sal{font-variant-numeric:tabular-nums}.wk{font-size:14px;margin-top:5px}.eh{font-size:24px;margin:0 0 10px}h3.eh{font-size:20px}
+.tot{background:var(--navy);color:#fff;border-radius:var(--r);padding:26px 28px;margin:0 0 36px}.tot>b{display:block;font-size:clamp(30px,4.4vw,46px);line-height:1.1}.tot>span{display:block;font-weight:500;font-size:18px;margin:8px 0 14px}.tot p{margin:8px 0 0;font-size:15px;max-width:46em;color:#dbe5f1}.tot .full{background:#fff;color:var(--ink)}
 .bands th[scope]{font-weight:500;font-size:16px;white-space:nowrap}.bands td[aria-hidden]{width:55%;vertical-align:middle}.bands i{display:block;height:18px;background:var(--teal);border-radius:0 4px 4px 0}.vh{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 .ro summary{font-size:14px;margin-top:4px}.ro ul{list-style:none;margin:6px 0 0;padding:0;font-size:14px}.ro li{display:flex;justify-content:space-between;gap:16px;padding:4px 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
 /* chart */

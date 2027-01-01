@@ -32,9 +32,13 @@ POS=re.compile(r'classified pos|^new positions|unclass',re.I)
 pay=lambda s:sum(a for m,a,x in leaf.values() if x==s and POS.search(m))
 for s in sec:
     if s not in seen and pay(s):groups[s]=[[s],[]]
+# Total pay. The salary list is sorted, so pay between two sampled places lies between their two amounts; take the middle.
+S=sorted(tuple(map(int,l.split('|'))) for l in lines('pay_sample.txt'))
+pub=S[0][1]+sum((b-a-1)*(x+y)/2+y for (a,x),(b,y) in zip(S,S[1:]))
+UNDER=40000 # assumed average for employees under $50,000, whose exact pay is not published
 out={'people':people,'groups':[[k,*v] for k,v in groups.items()],
  # from the sorted salary list: how many of its 45,511 entries are at or above each amount
- 'bands':[[200000,979],[150000,2493],[100000,8813],[75000,19080],[50000,45511]],'staff':sum(c for g in groups.values() for _,c in g[1]),'median':61678}
+ 'bands':[[200000,979],[150000,2493],[100000,8813],[75000,19080],[50000,45511]],'staff':sum(c for g in groups.values() for _,c in g[1]),'median':61678,'published':round(pub),'under':UNDER,'sample':len(S)}
 assert out['staff']==61554
 (root/'src/people.json').write_text(json.dumps(out,ensure_ascii=False,separators=(',',':')))
-print(len(people),'people,',len(groups),'staff groups; not on the roster:',[sec[k] for k,v in groups.items() if not v[1]])
+print('published salaries, about',round(pub/1e9,2),'billion');print(len(people),'people,',len(groups),'staff groups; not on the roster:',[sec[k] for k,v in groups.items() if not v[1]])

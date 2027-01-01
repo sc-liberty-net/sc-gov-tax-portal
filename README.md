@@ -15,7 +15,7 @@ To refresh the roads:
 1. `python3 tools/fetch_roads.py <folder>` downloads SCDOT's public layers, about 100 small requests spaced one second apart.
 2. `python3 tools/build_roads.py <folder> <counties-10m.json>` writes `roads/` and `src/map.json`. The county outlines come from the `us-atlas` npm package.
 
-To refresh the people, edit `sources/people.txt` (named officials and their pay) and `sources/roster.txt` (employees by agency), then run `python3 tools/build_people.py`. It matches each person to a budget line and writes `src/people.json`. The pay bands and the middle salary are typed into that script; they come from the sorted list in the state salary database. Run it again after `tools/rebuild.sh`, because budget line ids can change.
+To refresh the people, edit `sources/people.txt` (named officials and their pay) and `sources/roster.txt` (employees by agency), then run `python3 tools/build_people.py`. It matches each person to a budget line and writes `src/people.json`. Total pay is estimated from `sources/pay_sample.txt`, a sample of places in the sorted salary list, plus an assumed average for employees under $50,000. The pay bands and the middle salary are typed into that script; they come from the sorted list in the state salary database. Run it again after `tools/rebuild.sh`, because budget line ids can change.
 
 `node tools/make_images.js` redraws `favicon.ico`, `apple-touch-icon.png` and the link preview card `preview.png` from `src/icon.svg` and the page's own map. If the site moves, change the address in the `og:` tags in `src/index.html`.
 
